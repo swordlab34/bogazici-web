@@ -1,0 +1,23 @@
+/* Built by Sword Lab | Copyright (c) 2026 Sword Lab (Y. Yavuz Kılıç) - Aidora */
+/* F918-C5 'Sizi arayalim' formu: kendi kapsaminda (.sa-*), sayfanin stillerine dokunmaz. Renkler site paleti: lacivert #09102D, altin #B06A2C. */
+.sa-kutu{background:#09102D;color:#fff;padding:56px 0;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+.sa-ic{max-width:1180px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.sa-ust{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#E4A86E}
+.sa-kutu h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:12px 0 14px;color:#fff}
+.sa-metin p{color:rgba(255,255,255,.82);line-height:1.65;font-size:16px;margin:0}
+.sa-metin a{color:#E4A86E}
+.sa-form{background:#fff;color:#09102D;border-radius:24px;padding:28px;display:grid;gap:14px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.sa-form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.sa-form input[type=text],.sa-form input[type=tel],.sa-form select{width:100%;font:inherit;font-weight:500;font-size:16px;color:#09102D;background:#fff;border:1px solid rgba(11,13,40,.22);border-radius:12px;padding:12px 14px;min-height:48px;opacity:1;position:static;height:auto}
+.sa-form input:focus,.sa-form select:focus{outline:2px solid #1A4C82;outline-offset:1px;border-color:#1A4C82}
+.sa-onay{display:flex !important;grid-template-columns:none;gap:10px !important;align-items:flex-start;font-weight:500 !important;font-size:13px !important;line-height:1.5;color:#4C4F57}
+.sa-onay input{opacity:1 !important;position:static !important;width:20px !important;height:20px !important;flex:0 0 20px;margin-top:1px;accent-color:#B06A2C}
+.sa-onay a{color:#1A4C82}
+.sa-gizli{position:absolute !important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sa-dugme{font:inherit;font-weight:700;font-size:16px;color:#fff;background:#B06A2C;border:0;border-radius:999px;min-height:52px;padding:14px 22px;cursor:pointer}
+.sa-dugme:hover{background:#9A5622}
+.sa-dugme[disabled]{opacity:.6;cursor:default}
+.sa-durum{min-height:22px;font-size:14px;margin:0;color:#4C4F57}
+.sa-durum.sa-hata{color:#B42318}
+.sa-durum.sa-tamam{color:#1A7F37;font-weight:600}
+@media (max-width:860px){.sa-ic{grid-template-columns:1fr;gap:24px;padding:0 20px}.sa-kutu{padding:40px 0}.sa-form{padding:22px}}
