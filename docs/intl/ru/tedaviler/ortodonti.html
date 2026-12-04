@@ -44,6 +44,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <style>/* F673-B kart capasi: yapiskan baslik altinda kalmasin */[id^="v-"]{scroll-margin-top:160px}</style>
+<link rel="stylesheet" href="/assets/css/sizi-arayalim.css?v=2">
+<script src="/assets/js/sizi-arayalim.js?v=2" defer></script>
 </head>
 <body>
 <header>
@@ -162,6 +164,41 @@
 </div>
 <a class="geri-tedavi" href="../index.html#work">← Все направления лечения</a>
 </main>
+<!-- F918-C5 Sizi arayalim formu v2 (Aidora lead girisi; dil ru; WhatsApp / tel AYNEN) -->
+<section class="sa-kutu" id="sizi-arayalim" aria-labelledby="sa-baslik">
+  <div class="sa-ic">
+    <div class="sa-metin">
+      <span class="sa-ust">Координатор пациентов</span>
+      <h2 id="sa-baslik">Мы Вам перезвоним</h2>
+      <p>Оставьте имя и номер телефона, и наш координатор пациентов Вам перезвонит. Удобнее написать? <a href="https://wa.me/905542435634" target="_blank" rel="noopener">Написать в WhatsApp</a>.</p>
+    </div>
+    <form class="sa-form" data-uc="https://panel.dentalbosphorus.com/webhook/lead-giris?kaynak=web_bogazici" data-dil="ru" data-uluslararasi="1" data-m-ad="Пожалуйста, укажите Ваше имя." data-m-tel="Пожалуйста, укажите номер с кодом страны, например +7 916 123-45-67." data-m-onay="Чтобы продолжить, отметьте согласие." data-m-gonder="Отправка" data-m-tesekkur="Спасибо, мы получили Ваш номер. Наш координатор пациентов свяжется с Вами в ближайшее время." data-m-hata="Не удалось отправить. Попробуйте ещё раз или напишите нам в WhatsApp." data-m-wa="Написать в WhatsApp" novalidate>
+      <label>Имя и фамилия<input type="text" name="ad" autocomplete="name" maxlength="120" required></label>
+      <label>Номер телефона (с кодом страны)<input type="tel" name="telefon" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+7 916 123-45-67" dir="ltr" required></label>
+      <label>Интересующее лечение<select name="tedavi">
+          <option value="">Выберите</option>
+          <option value="implant">Имплантаты</option>
+          <option value="all-on-4">All-on-4</option>
+          <option value="zirkonyum">Циркониевые коронки</option>
+          <option value="lamina">Виниры (керамические накладки)</option>
+          <option value="gulus-tasarimi">Дизайн улыбки / Голливудская улыбка</option>
+          <option value="beyazlatma">Отбеливание зубов</option>
+          <option value="ortodonti" selected>Ортодонтия / элайнеры</option>
+          <option value="kanal">Лечение каналов</option>
+          <option value="protez">Коронки и мостовидные протезы</option>
+          <option value="cerrahi">Удаление зуба мудрости / хирургия</option>
+          <option value="cocuk">Лечение зубов у детей</option>
+          <option value="dis-eti">Пародонтология / удаление зубного камня</option>
+          <option value="acil">Неотложные стоматологические ситуации</option>
+          <option value="diger">Другое / пока не знаю</option>
+        </select></label>
+      <div class="sa-gizli" aria-hidden="true"><label>Ваш сайт<input type="text" name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
+      <label class="sa-onay"><input type="checkbox" name="kvkk" value="evet" required><span>Я ознакомился(-ась) с <a href="/intl/ru/yasal.html" target="_blank" rel="noopener">уведомлением о конфиденциальности</a> и согласен(-на) на обработку моих персональных данных для этой цели и на звонок.</span></label>
+      <button type="submit" class="sa-dugme">Перезвоните мне</button>
+      <p class="sa-durum" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 <!-- F683 Trustpilot: cerezsiz duz baglanti (betik / iframe / puan YOK) -->
 <div class="tp-rozet" style="text-align:center;padding:14px 16px 16px"><a href="https://www.trustpilot.com/evaluate/bogaziciadsp.com" target="_blank" rel="noopener nofollow" style="display:inline-block;padding:10px 20px;border:1px solid currentColor;border-radius:999px;font-size:14px;line-height:1.4;color:inherit;text-decoration:none">Оцените нас на Trustpilot</a></div>
 <footer>

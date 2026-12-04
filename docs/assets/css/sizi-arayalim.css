@@ -1,5 +1,7 @@
 /* Built by Sword Lab | Copyright (c) 2026 Sword Lab (Y. Yavuz Kılıç) - Aidora */
 /* F918-C5 'Sizi arayalim' formu: kendi kapsaminda (.sa-*), sayfanin stillerine dokunmaz. Renkler site paleti: lacivert #09102D, altin #B06A2C. */
+/* v2 (Reis 4 Ara 17:20): gonderimden sonra alanlar gizlenir, kartin yerinde buyuk ortali sonuc blogu (.sa-sonuc); hata ayni yerde kirmizi + WhatsApp. */
+/* v2 cok dil (Reis 4 Ara 17:21): ayni kurgu 6 dilde; RTL (ar) sayfada telefon alani soldan saga; bal tuzagi kirpma ile gizli (RTL'de yatay tasma yapmaz). */
 .sa-kutu{background:#09102D;color:#fff;padding:56px 0;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
 .sa-ic{max-width:1180px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
 .sa-ust{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#E4A86E}
@@ -13,11 +15,21 @@
 .sa-onay{display:flex !important;grid-template-columns:none;gap:10px !important;align-items:flex-start;font-weight:500 !important;font-size:13px !important;line-height:1.5;color:#4C4F57}
 .sa-onay input{opacity:1 !important;position:static !important;width:20px !important;height:20px !important;flex:0 0 20px;margin-top:1px;accent-color:#B06A2C}
 .sa-onay a{color:#1A4C82}
-.sa-gizli{position:absolute !important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sa-gizli{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;margin:-1px;padding:0;border:0}
 .sa-dugme{font:inherit;font-weight:700;font-size:16px;color:#fff;background:#B06A2C;border:0;border-radius:999px;min-height:52px;padding:14px 22px;cursor:pointer}
 .sa-dugme:hover{background:#9A5622}
 .sa-dugme[disabled]{opacity:.6;cursor:default}
 .sa-durum{min-height:22px;font-size:14px;margin:0;color:#4C4F57}
 .sa-durum.sa-hata{color:#B42318}
 .sa-durum.sa-tamam{color:#1A7F37;font-weight:600}
+.sa-form input[type=tel]{direction:ltr;text-align:start}
+[dir=rtl] .sa-form input[type=tel]{text-align:right}
+.sa-form.sa-gonderildi>:not(.sa-sonuc){display:none !important}
+.sa-sonuc{display:none;text-align:center;padding:28px 8px;scroll-margin:96px}
+.sa-sonuc.sa-acik{display:grid;justify-items:center;gap:14px}
+.sa-sonuc svg{width:64px;height:64px}
+.sa-sonuc p{margin:0;font-size:20px;line-height:1.45;font-weight:700;color:#09102D;max-width:30ch}
+.sa-sonuc.sa-hata-blok{padding:18px 8px;border:2px solid #B42318;border-radius:16px;background:#FEF3F2}
+.sa-sonuc.sa-hata-blok p{color:#B42318;font-size:17px}
+.sa-sonuc a{display:inline-block;font-weight:700;color:#fff;background:#1A7F37;border-radius:999px;padding:12px 22px;text-decoration:none}
 @media (max-width:860px){.sa-ic{grid-template-columns:1fr;gap:24px;padding:0 20px}.sa-kutu{padding:40px 0}.sa-form{padding:22px}}

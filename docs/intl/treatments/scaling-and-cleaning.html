@@ -38,6 +38,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <style>/* F673-B kart capasi: yapiskan baslik altinda kalmasin */[id^="v-"]{scroll-margin-top:160px}</style>
+<link rel="stylesheet" href="/assets/css/sizi-arayalim.css?v=2">
+<script src="/assets/js/sizi-arayalim.js?v=2" defer></script>
 </head>
 <body>
 <header>
@@ -122,6 +124,41 @@
 </div>
   <a class="geri-tedavi" href="../index.html#work">← All treatment areas</a>
 </main>
+<!-- F918-C5 Sizi arayalim formu v2 (Aidora lead girisi; dil en; WhatsApp / tel AYNEN) -->
+<section class="sa-kutu" id="sizi-arayalim" aria-labelledby="sa-baslik">
+  <div class="sa-ic">
+    <div class="sa-metin">
+      <span class="sa-ust">Patient coordinator</span>
+      <h2 id="sa-baslik">We&#x27;ll call you</h2>
+      <p>Leave your name and phone number and your patient coordinator will call you. Prefer to write? <a href="https://wa.me/905542435634" target="_blank" rel="noopener">Start on WhatsApp</a>.</p>
+    </div>
+    <form class="sa-form" data-uc="https://panel.dentalbosphorus.com/webhook/lead-giris?kaynak=web_bogazici" data-dil="en" data-uluslararasi="1" data-m-ad="Please enter your name." data-m-tel="Please enter your number with the country code, e.g. +44 7700 900123." data-m-onay="Please tick the consent box to continue." data-m-gonder="Sending" data-m-tesekkur="Thank you, we have your number. Your patient coordinator will call you shortly." data-m-hata="Could not be sent. Please try again or write to us on WhatsApp." data-m-wa="Write to us on WhatsApp" novalidate>
+      <label>Full name<input type="text" name="ad" autocomplete="name" maxlength="120" required></label>
+      <label>Phone number (with country code)<input type="tel" name="telefon" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+44 7700 900123" dir="ltr" required></label>
+      <label>Treatment you are interested in<select name="tedavi">
+          <option value="">Please choose</option>
+          <option value="implant">Implantology</option>
+          <option value="all-on-4">All-on-4</option>
+          <option value="zirkonyum">Zirconia crowns</option>
+          <option value="lamina">Veneers (porcelain laminates)</option>
+          <option value="gulus-tasarimi">Smile design / Hollywood smile</option>
+          <option value="beyazlatma">Teeth whitening</option>
+          <option value="ortodonti">Orthodontics / clear aligners</option>
+          <option value="kanal">Root canal treatment</option>
+          <option value="protez">Crowns and bridges</option>
+          <option value="cerrahi">Wisdom tooth extraction / oral surgery</option>
+          <option value="cocuk">Dental treatment for children</option>
+          <option value="dis-eti" selected>Periodontology / scaling and cleaning</option>
+          <option value="acil">Dental emergencies</option>
+          <option value="diger">Other / not sure yet</option>
+        </select></label>
+      <div class="sa-gizli" aria-hidden="true"><label>Your website<input type="text" name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
+      <label class="sa-onay"><input type="checkbox" name="kvkk" value="evet" required><span>I have read the <a href="/intl/privacy.html" target="_blank" rel="noopener">Privacy notice</a> and agree to my personal data being processed for this purpose and to being called.</span></label>
+      <button type="submit" class="sa-dugme">Call me</button>
+      <p class="sa-durum" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 <!-- F683 Trustpilot: cerezsiz duz baglanti (betik / iframe / puan YOK) -->
 <div class="tp-rozet" style="text-align:center;padding:14px 16px 16px"><a href="https://www.trustpilot.com/evaluate/bogaziciadsp.com" target="_blank" rel="noopener nofollow" style="display:inline-block;padding:10px 20px;border:1px solid currentColor;border-radius:999px;font-size:14px;line-height:1.4;color:inherit;text-decoration:none">Review us on Trustpilot</a></div>
 <footer>

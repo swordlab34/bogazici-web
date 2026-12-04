@@ -38,6 +38,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <style>/* F673-B kart capasi: yapiskan baslik altinda kalmasin */[id^="v-"]{scroll-margin-top:160px}</style>
+<link rel="stylesheet" href="/assets/css/sizi-arayalim.css?v=2">
+<script src="/assets/js/sizi-arayalim.js?v=2" defer></script>
 </head>
 <body>
 <header>
@@ -114,6 +116,41 @@
 </div>
   <a class="geri-tedavi" href="../index.html#work">جميع مجالات العلاج →</a>
 </main>
+<!-- F918-C5 Sizi arayalim formu v2 (Aidora lead girisi; dil ar; WhatsApp / tel AYNEN) -->
+<section class="sa-kutu" id="sizi-arayalim" aria-labelledby="sa-baslik">
+  <div class="sa-ic">
+    <div class="sa-metin">
+      <span class="sa-ust">منسّق المرضى</span>
+      <h2 id="sa-baslik">نتصل بكم</h2>
+      <p>اتركوا اسمكم ورقم هاتفكم وسيتصل بكم منسّق المرضى لدينا. تفضّلون الكتابة؟ <a href="https://wa.me/905542435634" target="_blank" rel="noopener">راسلونا عبر WhatsApp</a>.</p>
+    </div>
+    <form class="sa-form" data-uc="https://panel.dentalbosphorus.com/webhook/lead-giris?kaynak=web_bogazici" data-dil="ar" data-uluslararasi="1" data-m-ad="يرجى كتابة اسمكم." data-m-tel="يرجى كتابة رقمكم مع رمز الدولة، مثل ‎+971 50 123 4567." data-m-onay="للمتابعة، يرجى تحديد مربع الموافقة." data-m-gonder="جارٍ الإرسال" data-m-tesekkur="شكرًا لكم، تلقّينا رقمكم. سيتصل بكم منسّق المرضى لدينا في أقرب وقت." data-m-hata="تعذّر الإرسال. يرجى المحاولة مرة أخرى أو مراسلتنا عبر WhatsApp." data-m-wa="راسلونا عبر WhatsApp" novalidate>
+      <label>الاسم الكامل<input type="text" name="ad" autocomplete="name" maxlength="120" required></label>
+      <label>رقم الهاتف (مع رمز الدولة)<input type="tel" name="telefon" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+971 50 123 4567" dir="ltr" required></label>
+      <label>العلاج الذي يهمّكم<select name="tedavi">
+          <option value="">اختاروا</option>
+          <option value="implant">زراعة الأسنان</option>
+          <option value="all-on-4">All-on-4</option>
+          <option value="zirkonyum">تيجان الزركونيا</option>
+          <option value="lamina">القشور (اللامينا الخزفية)</option>
+          <option value="gulus-tasarimi">تصميم الابتسامة / ابتسامة هوليوود</option>
+          <option value="beyazlatma">تبييض الأسنان</option>
+          <option value="ortodonti">تقويم الأسنان / القوالب الشفافة</option>
+          <option value="kanal">علاج العصب</option>
+          <option value="protez">تركيبات التيجان والجسور</option>
+          <option value="cerrahi">خلع ضرس العقل / الجراحة</option>
+          <option value="cocuk">علاج الأسنان عند الأطفال</option>
+          <option value="dis-eti" selected>أمراض اللثة / تنظيف الجير</option>
+          <option value="acil">حالات الأسنان الطارئة</option>
+          <option value="diger">أخرى / لست متأكدًا بعد</option>
+        </select></label>
+      <div class="sa-gizli" aria-hidden="true"><label>موقعكم الإلكتروني<input type="text" name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
+      <label class="sa-onay"><input type="checkbox" name="kvkk" value="evet" required><span>قرأتُ <a href="/intl/ar/yasal.html" target="_blank" rel="noopener">إشعار الخصوصية</a> وأوافق على معالجة بياناتي الشخصية لهذا الغرض وعلى الاتصال بي.</span></label>
+      <button type="submit" class="sa-dugme">اتصلوا بي</button>
+      <p class="sa-durum" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 <!-- F683 Trustpilot: cerezsiz duz baglanti (betik / iframe / puan YOK) -->
 <div class="tp-rozet" style="text-align:center;padding:14px 16px 16px"><a href="https://www.trustpilot.com/evaluate/bogaziciadsp.com" target="_blank" rel="noopener nofollow" style="display:inline-block;padding:10px 20px;border:1px solid currentColor;border-radius:999px;font-size:14px;line-height:1.4;color:inherit;text-decoration:none">قيّمونا على Trustpilot</a></div>
 <footer>

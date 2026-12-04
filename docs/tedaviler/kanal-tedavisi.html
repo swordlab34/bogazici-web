@@ -38,8 +38,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <style>/* F673-B kart capasi: yapiskan baslik altinda kalmasin */[id^="v-"]{scroll-margin-top:160px}</style>
-<link rel="stylesheet" href="/assets/css/sizi-arayalim.css">
-<script src="/assets/js/sizi-arayalim.js" defer></script>
+<link rel="stylesheet" href="/assets/css/sizi-arayalim.css?v=2">
+<script src="/assets/js/sizi-arayalim.js?v=2" defer></script>
 </head>
 <body>
 
@@ -132,7 +132,7 @@
   <a class="geri-tedavi" href="../index.html#work">← Tüm tedavi alanları</a>
 </main>
 
-<!-- F918-C5 Sizi arayalim formu (Aidora lead girisi; WhatsApp / tel AYNEN) -->
+<!-- F918-C5 Sizi arayalim formu v2 (Aidora lead girisi; dil tr; WhatsApp / tel AYNEN) -->
 <section class="sa-kutu" id="sizi-arayalim" aria-labelledby="sa-baslik">
   <div class="sa-ic">
     <div class="sa-metin">
@@ -140,9 +140,9 @@
       <h2 id="sa-baslik">Sizi arayalım</h2>
       <p>Adınızı ve telefon numaranızı bırakın, hasta koordinatörümüz sizi arasın. Yazmayı tercih ederseniz <a href="https://wa.me/905542435634" target="_blank" rel="noopener">WhatsApp'tan</a> da ulaşabilirsiniz.</p>
     </div>
-    <form class="sa-form" data-uc="https://panel.dentalbosphorus.com/webhook/lead-giris?kaynak=web_bogazici" novalidate>
+    <form class="sa-form" data-uc="https://panel.dentalbosphorus.com/webhook/lead-giris?kaynak=web_bogazici" data-dil="tr" data-uluslararasi="0" data-m-ad="Lütfen adınızı yazın." data-m-tel="Lütfen telefon numaranızı alan koduyla yazın (yurt dışı numarada ülke koduyla, ör. +49)." data-m-onay="Devam etmek için KVKK onay kutusunu işaretleyin." data-m-gonder="Gönderiliyor" data-m-tesekkur="Teşekkürler, numaranızı aldık. Hasta koordinatörümüz en kısa sürede sizi arayacak." data-m-hata="Gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp&#x27;tan yazın." data-m-wa="WhatsApp&#x27;tan yazın" novalidate>
       <label>Adınız soyadınız<input type="text" name="ad" autocomplete="name" maxlength="120" required></label>
-      <label>Telefon numaranız<input type="tel" name="telefon" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="05xx xxx xx xx" required></label>
+      <label>Telefon numaranız<input type="tel" name="telefon" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="05xx xxx xx xx" dir="ltr" required></label>
       <label>İlgilendiğiniz tedavi<select name="tedavi">
           <option value="">Seçiniz</option>
           <option value="implant">İmplant</option>
@@ -161,7 +161,7 @@
           <option value="diger">Diğer / emin değilim</option>
         </select></label>
       <div class="sa-gizli" aria-hidden="true"><label>Web siteniz<input type="text" name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
-      <label class="sa-onay"><input type="checkbox" name="kvkk" value="evet" required><span><a href="/kvkk.html" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a>'ni okudum; kişisel verilerimin bu amaçla işlenmesini ve beni aramanızı kabul ediyorum.</span></label>
+      <label class="sa-onay"><input type="checkbox" name="kvkk" value="evet" required><span><a href="/kvkk.html" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a>&#x27;ni okudum; kişisel verilerimin bu amaçla işlenmesini ve beni aramanızı kabul ediyorum.</span></label>
       <button type="submit" class="sa-dugme">Beni arayın</button>
       <p class="sa-durum" role="status" aria-live="polite"></p>
     </form>

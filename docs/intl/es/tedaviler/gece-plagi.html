@@ -38,6 +38,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <style>/* F673-B kart capasi: yapiskan baslik altinda kalmasin */[id^="v-"]{scroll-margin-top:160px}</style>
+<link rel="stylesheet" href="/assets/css/sizi-arayalim.css?v=2">
+<script src="/assets/js/sizi-arayalim.js?v=2" defer></script>
 </head>
 <body>
 <header>
@@ -118,6 +120,41 @@
 </div>
   <a class="geri-tedavi" href="../index.html#work">← Todas las áreas de tratamiento</a>
 </main>
+<!-- F918-C5 Sizi arayalim formu v2 (Aidora lead girisi; dil es; WhatsApp / tel AYNEN) -->
+<section class="sa-kutu" id="sizi-arayalim" aria-labelledby="sa-baslik">
+  <div class="sa-ic">
+    <div class="sa-metin">
+      <span class="sa-ust">Coordinación de pacientes</span>
+      <h2 id="sa-baslik">Le llamamos</h2>
+      <p>Déjenos su nombre y su número de teléfono y nuestro coordinador de pacientes le llamará. ¿Prefiere escribir? <a href="https://wa.me/905542435634" target="_blank" rel="noopener">Escríbanos por WhatsApp</a>.</p>
+    </div>
+    <form class="sa-form" data-uc="https://panel.dentalbosphorus.com/webhook/lead-giris?kaynak=web_bogazici" data-dil="es" data-uluslararasi="1" data-m-ad="Por favor, escriba su nombre." data-m-tel="Por favor, escriba su número con el prefijo internacional, p. ej. +34 612 345 678." data-m-onay="Para continuar, marque la casilla de consentimiento." data-m-gonder="Enviando" data-m-tesekkur="Gracias, hemos recibido su número. Nuestro coordinador de pacientes le llamará en breve." data-m-hata="No se ha podido enviar. Inténtelo de nuevo o escríbanos por WhatsApp." data-m-wa="Escríbanos por WhatsApp" novalidate>
+      <label>Nombre y apellidos<input type="text" name="ad" autocomplete="name" maxlength="120" required></label>
+      <label>Teléfono (con prefijo internacional)<input type="tel" name="telefon" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+34 612 345 678" dir="ltr" required></label>
+      <label>Tratamiento que le interesa<select name="tedavi">
+          <option value="">Seleccione</option>
+          <option value="implant">Implantes</option>
+          <option value="all-on-4">All-on-4</option>
+          <option value="zirkonyum">Coronas de zirconio</option>
+          <option value="lamina">Carillas (láminas de porcelana)</option>
+          <option value="gulus-tasarimi">Diseño de sonrisa / Sonrisa de Hollywood</option>
+          <option value="beyazlatma">Blanqueamiento dental</option>
+          <option value="ortodonti">Ortodoncia / alineadores transparentes</option>
+          <option value="kanal">Tratamiento de conductos</option>
+          <option value="protez">Prótesis de coronas y puentes</option>
+          <option value="cerrahi">Extracción de muelas del juicio / cirugía oral</option>
+          <option value="cocuk">Tratamiento dental en niños</option>
+          <option value="dis-eti">Periodoncia / limpieza dental</option>
+          <option value="acil">Urgencias dentales</option>
+          <option value="diger" selected>Otro / aún no lo sé</option>
+        </select></label>
+      <div class="sa-gizli" aria-hidden="true"><label>Su sitio web<input type="text" name="web_sitesi" tabindex="-1" autocomplete="off"></label></div>
+      <label class="sa-onay"><input type="checkbox" name="kvkk" value="evet" required><span>He leído el <a href="/intl/es/yasal.html" target="_blank" rel="noopener">aviso de privacidad</a> y acepto el tratamiento de mis datos personales con este fin y que me llamen.</span></label>
+      <button type="submit" class="sa-dugme">Llámenme</button>
+      <p class="sa-durum" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 <!-- F683 Trustpilot: cerezsiz duz baglanti (betik / iframe / puan YOK) -->
 <div class="tp-rozet" style="text-align:center;padding:14px 16px 16px"><a href="https://www.trustpilot.com/evaluate/bogaziciadsp.com" target="_blank" rel="noopener nofollow" style="display:inline-block;padding:10px 20px;border:1px solid currentColor;border-radius:999px;font-size:14px;line-height:1.4;color:inherit;text-decoration:none">Valórenos en Trustpilot</a></div>
 <footer>
